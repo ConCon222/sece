@@ -99,7 +99,7 @@
     and cultural frameworks.
 - journal: Nature Aging
   publisher: Nature Portfolio
-  tag: &id027
+  tag: &id028
   - Life Sciences
   title: Cellular Senescence 2025
   abstract_deadline: ''
@@ -873,6 +873,19 @@
   link: https://link.springer.com/collections/iffhjcagac
   description: The rapid integration of artificial intelligence (AI) into educational practice has substantially reconfigured
     the feedback landscape in writing education. While AI tools can alleviate teacher workload and p...
+- journal: International Journal of Educational Technology in Higher Education
+  publisher: Springer
+  tag:
+  - Educational Technology
+  - Higher Education
+  title: 'The Digital Transformation of Higher Education in the EU: Challenges, Opportunities, and Best Practices'
+  abstract_deadline: ''
+  fullpaper_deadline: 28 February 2027
+  fullpaper_deadline_sort: '2027-02-28'
+  editors: ''
+  link: https://link.springer.com/collections/cdieccbfac
+  description: The dossier seeks to address, from an international perspective, the processes of digital transformation in
+    higher education and their pedagogical, social, political, and ethical implications. Far from under...
 - journal: Nature Communications
   publisher: Nature Portfolio
   tag: *id007
@@ -934,6 +947,17 @@
   link: https://link.springer.com/collections/ebeigfdahj
   description: Doctoral training, while varying in length across different national systems, is generally considered the highest
     degree level in higher education. It takes place after the master phase, involves the carryin...
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Remembering World War I: archives, history and empire'
+  abstract_deadline: ''
+  fullpaper_deadline: 01 March 2027
+  fullpaper_deadline_sort: '2027-03-01'
+  editors: ''
+  link: https://www.nature.com/collections/jahcehjefe
+  description: This Collection invites interdisciplinary scholarship that re-examines World War I through diverse lenses,
+    uncovering overlooked narratives and challenging Eurocentric perspectives.
 - journal: Nature Communications
   publisher: Nature Portfolio
   tag: *id007
@@ -970,17 +994,6 @@
   description: We encourage submissions that showcase technical and conceptual advances in the discovery, characterisation,
     mechanistic roles and functional consequences of emerging PTMs that extend beyond classical phosphorylation and ubiquitylation
     paradigms.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Remembering World War I: archives, history and empire'
-  abstract_deadline: ''
-  fullpaper_deadline: 01 March 2027
-  fullpaper_deadline_sort: '2027-03-01'
-  editors: ''
-  link: https://www.nature.com/collections/jahcehjefe
-  description: This Collection invites interdisciplinary scholarship that re-examines World War I through diverse lenses,
-    uncovering overlooked narratives and challenging Eurocentric perspectives.
 - journal: Humanities and Social Sciences Communications
   publisher: Nature Portfolio
   tag: *id001
@@ -1085,6 +1098,18 @@
   link: https://www.nature.com/collections/gdegcjbdcj
   description: This Collection investigates the blurred boundaries between state and non-state actors in maritime contexts,
     with a particular focus on how legitimacy is constructed, contested, and operationalised in policy and practice.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Islam – belief, politics and culture
+  abstract_deadline: ''
+  fullpaper_deadline: 16 March 2027
+  fullpaper_deadline_sort: '2027-03-16'
+  editors: ''
+  link: https://www.nature.com/collections/dcbejgjgbi
+  description: This Collection looks to explore Islam and its place in the world today. The Collection is interested in the
+    belief, culture and politics of this major religion, welcoming research on the everyday lives of modern Muslims, the religion's
+    links to politics, and also the cultural imprint of Islam on society.
 - journal: Nature Communications
   publisher: Nature Portfolio
   tag: *id007
@@ -1099,15 +1124,14 @@
 - journal: Humanities and Social Sciences Communications
   publisher: Nature Portfolio
   tag: *id001
-  title: Islam – belief, politics and culture
+  title: Children, teenagers and social media
   abstract_deadline: ''
-  fullpaper_deadline: 16 March 2027
-  fullpaper_deadline_sort: '2027-03-16'
+  fullpaper_deadline: 17 March 2027
+  fullpaper_deadline_sort: '2027-03-17'
   editors: ''
-  link: https://www.nature.com/collections/dcbejgjgbi
-  description: This Collection looks to explore Islam and its place in the world today. The Collection is interested in the
-    belief, culture and politics of this major religion, welcoming research on the everyday lives of modern Muslims, the religion's
-    links to politics, and also the cultural imprint of Islam on society.
+  link: https://www.nature.com/collections/jiejaideha
+  description: This Collection invites contributions that critically explore the relationships between children, teenagers
+    and social media.
 - journal: Nature Communications
   publisher: Nature Portfolio
   tag: *id007
@@ -1124,14 +1148,14 @@
 - journal: Humanities and Social Sciences Communications
   publisher: Nature Portfolio
   tag: *id001
-  title: Children, teenagers and social media
+  title: Interdisciplinary approaches to antiquity
   abstract_deadline: ''
-  fullpaper_deadline: 17 March 2027
-  fullpaper_deadline_sort: '2027-03-17'
+  fullpaper_deadline: 18 March 2027
+  fullpaper_deadline_sort: '2027-03-18'
   editors: ''
-  link: https://www.nature.com/collections/jiejaideha
-  description: This Collection invites contributions that critically explore the relationships between children, teenagers
-    and social media.
+  link: https://www.nature.com/collections/bbeidaacgj
+  description: This Humanities and Social Sciences Communications Collection invites interdisciplinary research that deepens
+    understanding of the people, societies, environments, and ideas that shaped the ancient world in all its global variations.
 - journal: Nature Communications
   publisher: Nature Portfolio
   tag: *id007
@@ -1154,17 +1178,6 @@
   link: https://www.nature.com/collections/acjcjchcdf
   description: This cross-journal collection invites manuscripts examining how soil microbial communities interact with changing
     environments to regulate carbon sequestration.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Interdisciplinary approaches to antiquity
-  abstract_deadline: ''
-  fullpaper_deadline: 18 March 2027
-  fullpaper_deadline_sort: '2027-03-18'
-  editors: ''
-  link: https://www.nature.com/collections/bbeidaacgj
-  description: This Humanities and Social Sciences Communications Collection invites interdisciplinary research that deepens
-    understanding of the people, societies, environments, and ideas that shaped the ancient world in all its global variations.
 - journal: Humanities and Social Sciences Communications
   publisher: Nature Portfolio
   tag: *id001
@@ -1446,6 +1459,19 @@
   editors: ''
   link: https://onlinelibrary.wiley.com/page/journal/15457249/homepage/call-for-papers/si-2026-001253
   description: ''
+- journal: Language Policy
+  publisher: Springer
+  tag:
+  - Education Policy & Social Issues
+  - Language Education & Acquisition
+  title: Language Policy in Central Asia
+  abstract_deadline: ''
+  fullpaper_deadline: 31 August 2027
+  fullpaper_deadline_sort: '2027-08-31'
+  editors: ''
+  link: https://link.springer.com/collections/jcgbccagdb
+  description: 'Guest Editors: Juldyz Smagulova and Artem Zadorozhnyy This topical collection approaches Central Asia, comprising
+    Kazakhstan, Kyrgyzstan, Uzbekistan, Turkmenistan, and Tajikistan, as a theoretically generati...'
 - journal: System
   publisher: Elsevier
   tag:
@@ -1936,6 +1962,712 @@
   link: https://drive.google.com/file/d/1exUpgd0gA9gO4dToLqe40zni8YFkpZut/view?usp=drive_link
   description: Call for papers for a special issue on “ Trustworthy AI-Enhanced Education Data Governance, Pedagogical Evidence,
     and Human Oversight .”
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Travelling by taste: food, heritage and tourism'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/agcgbjdhbd
+  description: This Collection invites scholarship that explores food tourism across diverse disciplinary, cultural, geographical,
+    historical, and institutional contexts.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Multilingual educational futures
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/efjadjcgfc
+  description: "\uFEFFThis Collection explores the daily realities of multilingual education and the ways in which it can\
+    \ support inclusive, equitable and effective learning across all stages of education."
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Framing US interventionism: media, representation, and foreign policy'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/dafbffddbi
+  description: This Humanities and Social Sciences Communications Collection examines the communicative and symbolic aspects
+    of US interventionism, with a focus on how the media, both domestic and foreign, portray the US and the states it interacts
+    with.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Human judgment, governance, and well-being in digitally mediated service systems.
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/caaifgijch
+  description: This Collection aims to provide a globally relevant, human-centred understanding of responsible generative
+    AI and to connect research communities that often study human judgment, technology governance, service systems, and well-being.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Multimodal literacy and media literacy
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/dgeabeahab
+  description: This Collection welcomes research examining multimodal and media literacies as social, cultural, educational
+    and political practices.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Mapping propaganda: practices, media and power'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/gbddcjbdbi
+  description: This Collection welcomes research that maps propaganda practices across different historical periods, political
+    systems, cultural settings and forms of media.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Light and the built environment: infrastructure, perception, and the human impacts of illumination'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/gdecgbgeii
+  description: This Collection explores the cultural, spatial, human health policy, and general political dimensions of artificial
+    illumination. It considers how light functions as a marker of development, and a medium through which safety and visibility
+    are negotiated.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Food security: insights from land use transition, population aging, and agricultural product circulation'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/fbebiccjdh
+  description: This Humanities and Social Sciences Communications Collection welcomes research on the challenges, innovations,
+    and solutions related to food security.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Under the spell: the rise and impact of conspiracy theories and cults in modern society'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/fgadegjjbe
+  description: In today's hyper-connected world, cults and conspiracy theories have found fertile ground to flourish, often
+    preying on societal fears, uncertainties, and the human need for belonging. With the rapid spread of misinformation through
+    social media, modern cults and fringe beliefs are evolving beyond physical communities into digital echo chambers. These
+    movements can wield significant influence, from undermining trust in public institutions to shaping political and social
+    behaviour.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Euroscepticism in theory and practice
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/bhedgiidhc
+  description: The Collection invites theoretical, empirical, historical, and comparative research examining both established
+    and emerging forms of Euroscepticism.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Affordable housing: challenges, innovations, and solutions'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/bidghfhiga
+  description: "\uFEFFThis Collection welcomes research on the challenges, innovations, and solutions related to affordable\
+    \ housing."
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Emotional memory: construction, recall and meaning-making'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/gaidhdhbdh
+  description: Exploring the mechanisms, functions and consequences of emotionally charged memories, and the ways in which
+    they are shaped by factors such as personal meaning, social context and developmental stage
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Socio-economic inequalities in educational opportunities and outcomes
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/fejifdciii
+  description: This Humanities and Social Sciences Collection invites interdisciplinary scholarship that explores the relationship
+    between socio-economic inequalities and educational outcomes across diverse cultural, historical and institutional contexts.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'The new intelligence age: surveillance, espionage and power'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/hfiahhicfb
+  description: This Humanities and Social Sciences Communications Collection invites research exploring the transformation
+    of espionage, intelligence, and information-gathering in the contemporary world.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'When communication goes wrong: exploring the psychology and linguistics of miscommunication'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/baacgejaga
+  description: Through this call, we aim to bring together research that uncovers the psychological and linguistic processes
+    that underlie miscommunication and offer insights into strategies that can minimise them.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Awe and wonder – cultural, emotional and existential perspectives
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/bjbahbehih
+  description: This Collection explores how wonder and awe operate not only within individuals, but across cultures, histories,
+    social structures and belief systems and in contemporary life.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Censorship, power and the politics of expression
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/hbjbgffeab
+  description: This Collection welcomes research examining censorship as a historical, political, cultural and social phenomenon.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Political ‘extremists’ and ‘moderates’: psychological mechanisms and social perceptions'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/afhfachibe
+  description: This Collection explores the psychological and social underpinnings of political and ideological extremism
+    and perceptions of what constitutes being politically ‘moderate’.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Digitalisation and inequality in later-life work: risks, resilience, and inclusion'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/baafedhbdj
+  description: This Collection welcomes interdisciplinary research examining how digitalisation transforms opportunities,
+    risks and inequalities in later-life work.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Inclusive education
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/dcfjchacag
+  description: This Collection invites interdisciplinary contributions that critically examine the theories, practices, and
+    politics of inclusive education.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Taxes, tariffs and trade wars in the global economy
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/gcjdcjabgd
+  description: This Collection invites research that interrogates taxes, tariffs and trade wars primarily through the lens
+    of global economics and finance, and international business studies.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Translating food futures: multilingual communication, responsible innovation, and everyday sustainability'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/iiibiahjci
+  description: Food futures refer to emerging transformations in food production, distribution, regulation, and consumption
+    under conditions of climate pressure, technological change, and sustainability transition.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'The rise of informal digital learning: new paradigms for pedagogy, equity and educational futures'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/fiigeaggcf
+  description: Informal digital learning, spanning engagement with mobile devices, online platforms, and AI tools, is reshaping
+    how education is experienced and understood in the digital age. Submissions that integrate critical, theoretical, and
+    global perspectives are especially encouraged, as are studies that foreground issues of social justice, diversity, and
+    inclusion in digital learning.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Emotions in politics: democratic participation, belonging and division'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/gdfdffgfge
+  description: This Collection aims to advance interdisciplinary research on the role of emotions in political participation,
+    democratic life and collective political identities.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Far-right mobilisation and democratic transformation
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/fcbfiecieg
+  description: This Humanities and Social Sciences Communications Collection examines the contemporary dynamics of far-right
+    mobilisation and its implications for democracy. We invite interdisciplinary contributions from political science, sociology,
+    media studies, history, law, anthropology, and related fields that explore how far-right actors mobilise, gain legitimacy,
+    interact with institutions and opponents, and influence democratic life across different context
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Political trust: trends, crises, and measurement'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/ejjcigjgee
+  description: This Collection invites scholarship that examines political trust as a dynamic, multidimensional phenomenon.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Ageism
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/abccbiafgh
+  description: This Collection invites scholarship that explores ageism in all its forms.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Sacred substances, Social Worlds: Psychedelics Across Cultures'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/dhjcegfcfh
+  description: This cross-journal Collection collaboratively by Humanities & Social Sciences Communications and Scientific
+    Reports, brings together research from the humanities, social sciences, and natural sciences to examine how psychedelics
+    and entheogens shape human experience, social organisation, and biological systems.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Living with human enhancement – ethical, social, and psychological dimensions
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/biafefeaci
+  description: This Collection aims to explore and reframe the psychological, sociological, philosophical, ethical, cultural,
+    and political dimensions of human enhancement.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Pharmaceutical intellectual property
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/bffjbiagge
+  description: This Collection invites submissions addressing the multifaceted legal, economic, ethical, and policy dimensions
+    of pharmaceutical intellectual property from diverse disciplinary perspectives and geographical contexts.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Beyond the classroom: alternative education across contexts'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/jdiagcfbdi
+  description: This Collection examines alternative forms of education and their social, cultural, political, and psychological
+    implications. We invite research that explores alternative educational practices, including community-led learning, informal
+    and non-formal education, experimental pedagogies, digital learning spaces, and decolonial or indigenous knowledge systems.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Crisis and resilience in Latin American politics
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/dgaccbigjj
+  description: This Collection seeks to explore continuity and change in Latin American politics in both historical and contemporary
+    perspectives.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Museums and archives as educational institutions
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/ceadaajfhd
+  description: This Collection invites interdisciplinary scholarship that examines museums and archives as sites of formal
+    and informal education, exploring their pedagogical strategies, social responsibilities, and transformative potential.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Contemporary dialogues in global critical theory
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/ciiaeejbii
+  description: This Collection aims to explore social, political, and academic debates that have emerged specifically in the
+    21st Century and are crucial for the development of our global societies.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Grievances and victimhood in social and political engagement
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/cgebiajcie
+  description: This Collection explores how grievance and victimhood shape political and social engagement, particularly the
+    social and behavioural psychological dimensions of grievance formation, mobilisation, and political expression.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Food politics in the Global South
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/ighcaihiec
+  description: This Humanities and Social Sciences Communications Collection seeks critical, interdisciplinary reflections
+    on the politics of food in the Global South. We welcome empirical and theoretical contributions from political science,
+    sociology, anthropology, economics, history, development studies, environmental studies, and related fields.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Translating across cultures: literature, film and other media'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/gibifiddaj
+  description: This Collection invites interdisciplinary scholarship that explores translation as a cultural, aesthetic, and
+    political practice across literature, film, and other media.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Sign Languages: acquisition, application and transmission'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/aeiidcjiga
+  description: This Collection seeks to explore sign languages as linguistic, cultural, and social phenomena.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: The politics of museums and national monuments
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/bgfibcchjj
+  description: This Collection invites interdisciplinary scholarship that interrogates the politics of museums and national
+    monuments.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Zombies in culture, society, and thought
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/gjhijaeefg
+  description: This Collection invites interdisciplinary scholarship that engages with the zombie as a cultural, philosophical,
+    and social figure.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Burnout
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/ggjdhifbfe
+  description: This Collection invites scholarship that explores burnout from across the humanities and social sciences.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Fiscal policies and energy vulnerability: tackling fuel and energy poverty in a changing global landscape'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/bcedhjdffh
+  description: This Collection seeks to address the urgent and evolving intersection of fiscal policy and energy poverty,
+    a critical issue amid recent international crises, climate transition imperatives, and rising energy costs.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Research futures: opportunities, challenges, and competitiveness of doctoral and early-career researchers'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/jjbecghcag
+  description: This Collection aims to generate a comprehensive, interdisciplinary exploration of the evolving conditions
+    of doctoral and early-career research, including both challenges and opportunities.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Arctic exceptionalism amidst emerging global tensions
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/iafdhgdcad
+  description: This Collection explores the increasing pressure on the cooperative and peaceful shared governance of the Arctic,
+    due to rising global geopolitical tension.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Transdisciplinary research for transformative change: from conceptual insights to societal impact'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/dajgjhbcfg
+  description: This article Collection aims to advance transdisciplinary and transformative conceptual and methodological
+    approaches to societal and global challenges.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Political participation and mobilisation in Central and Eastern Europe
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/bfccjjdhbg
+  description: This Collection aims to facilitate interdisciplinary dialogue on political participation and mobilisation in
+    Central and Eastern Europe by examining historical trajectories, contemporary practices, and emerging trends.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Psychology of racism and prejudice
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/jghdcfgjii
+  description: This Collection investigates the psychology of racism and prejudice, bringing together insights from cognitive,
+    social, developmental, and cultural psychology, as well as sociology, history, and anthropology.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: The economics of social mobility
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/gcdcdcfbce
+  description: This Collection invites research that explores social mobility primarily from the perspective of economics,
+    including labour economics, public finance, development economics, and macroeconomics.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Contemporary Catholicism(s): global perspectives on belief, power and identity'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/ahacifjjig
+  description: This Collection seeks to critically examine the political, social and cultural dimensions of Catholicism today,
+    including interdisciplinary perspectives, that explore Catholicism.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: &id027
+  - Interdisciplinary Science
+  - General Education
+  title: Critical simulation studies
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/aabdfahjif
+  description: This Humanities and Social Sciences Communications Collection invites scholars to explore the empirical growth
+    of simulation across a wide range of domains. There will be a cross-cutting emphasis on the digital aspects of simulation,
+    including algorithms, large language models (GenAI), bots, and technology platforms.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Rethinking the blue economy: sustainability, equity and ocean futures'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/egahhhbifb
+  description: This Collection seeks contributions that critically engage with the blue economy as both a policy agenda and
+    a field of practice, exploring its implications across political, ecological and economic domains.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Terrorism, radicalisation and social order: perspectives on emerging threats and responses'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/ejdcaehbha
+  description: This Humanities and Social Sciences Communications Collection invites research papers examining terrorism and
+    terrorist threats through the lenses of political science, sociology and related disciplines. We welcome original research
+    that explores the causes, dynamics and consequences of terrorism, as well as responses to it, in both contemporary and
+    historical contexts.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Loneliness and social isolation
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/djjhacjggg
+  description: This Collection invites research that sheds light on loneliness, social isolation and related themes, such
+    as what makes people lonely or socially isolated, and what can be done to alleviate negative effects
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Education in the Anthropocene
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/ebiaebbaaj
+  description: This Collection explores learning and pedagogy as a backdrop to navigate the barriers of the renewed aspiration
+    of a transition economy.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'From bits of history to bytes of data: AI and the study of the ancient Near East'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/ibaaacccci
+  description: This Collection aims at examining the computational and digital study of “greater Western Asia” and its epistemological
+    implications.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Culture in code: intercultural competence in the age of AI and globalisation'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/jfijibbbah
+  description: This Collection explores complex interactions between cutting-edge technological advancements and the intricate
+    tapestry of cultural interactions.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Divisive politics, polarisation and democratic decline
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/jfbdfbhaja
+  description: This collection sets out to take a holistic view of what has been termed ‘nasty politics’ and its implications
+    for society and democracy.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Philosophy [in:of:for:and] digital knowledge infrastructures
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/iiafadfeaf
+  description: This Collection will bring together philosophical contributions concerning digital knowledge infrastructure,
+    broadly construed.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id027
+  title: STEM education
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/gabichegcb
+  description: This Guest Edited Collection invites research and review articles on all aspects of STEM teaching, learning,
+    and assessment.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Expertise in integration and implementation for transformative research
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/ahbhdghcda
+  description: Collection examining the specialised knowledge, skills, competencies and dispositional attributes required
+    to identify which disciplinary and stakeholder knowledges are relevant, synthesise different perspectives, manage power
+    imbalances and legacies of colonisation in researching problems, and accommodate conflicting values and world views, including
+    across different cultures.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Continuity and change in Russian politics
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/zsjgyfyvfr
+  description: Explorations of how continuity and change have shaped Russian politics over the last century and what their
+    legacies are today.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Discourse studies: theories and methodologies at the crossroads of language and society'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/gxplbgvcbv
+  description: Contemporary challenges in the broader context of discourse studies from a range of theoretical and methodological
+    vantage points.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Interdisciplinarity in theory and practice
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/qtqsgncqqp
+  description: This collection is concerned primarily with the theory and practice of interdisciplinarity.
 - journal: Nature
   publisher: Nature Portfolio
   tag: *id008
@@ -3789,17 +4521,6 @@
 - journal: Nature Communications
   publisher: Nature Portfolio
   tag: *id007
-  title: Blue Economy
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/iibdiechaa
-  description: This cross-journal Collection highlights a wide range of research spanning sustainable fisheries and food security
-    to blue finance, ocean governance and low-carbon shipping.
-- journal: Nature Communications
-  publisher: Nature Portfolio
-  tag: *id007
   title: Climate Change and Infectious Diseases
   abstract_deadline: ''
   fullpaper_deadline: ''
@@ -3960,41 +4681,6 @@
 - journal: Nature Communications
   publisher: Nature Portfolio
   tag: *id007
-  title: Mechanisms and impact of 3D genome organisation
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/bacjiafbeh
-  description: This collection welcomes submissions investigating mechanisms of TAD formation and maintenance, chromatin looping
-    and gene regulation, impact of 3D genome on transcriptional landscapes and high-throughput methods for studying genome
-    organisation.
-- journal: Nature Communications
-  publisher: Nature Portfolio
-  tag: *id007
-  title: Artificial Intelligence Methodology in Structural Biology
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/jbdjhghacg
-  description: In this joint collection between Communications Biology, Nature Communications, Nature Structural & Molecular
-    Biology, and Scientific Reports, we invite submissions containing new methods for the prediction of structure of macromolecules
-    such as proteins, peptides and RNA.
-- journal: Nature Communications
-  publisher: Nature Portfolio
-  tag: *id007
-  title: Signalling Pathways of Innate Immunity
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/ihibjjdcee
-  description: In this cross-journal Collection, we invite research into the complex signalling pathways of innate immunity,
-    emphasising the activation and regulation of pattern recognition receptors in response to microbial and endogenous triggers.
-- journal: Nature Communications
-  publisher: Nature Portfolio
-  tag: *id007
   title: Health outcomes of adversity in early life
   abstract_deadline: ''
   fullpaper_deadline: ''
@@ -4054,7 +4740,7 @@
     aims to promote inclusive strategies and foster a deeper understanding of learning in all its forms.
 - journal: Nature Aging
   publisher: Nature Portfolio
-  tag: *id027
+  tag: *id028
   title: Cognitive Resilience in Aging
   abstract_deadline: ''
   fullpaper_deadline: ''
@@ -4063,707 +4749,3 @@
   link: https://www.nature.com/collections/aabfdcdgce
   description: In this collection we invite original research, reviews and perspectives that advance our understanding of
     the mechanisms and determinants of cognitive resilience in the aging brain.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Travelling by taste: food, heritage and tourism'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/agcgbjdhbd
-  description: This Collection invites scholarship that explores food tourism across diverse disciplinary, cultural, geographical,
-    historical, and institutional contexts.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Multilingual educational futures
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/efjadjcgfc
-  description: "\uFEFFThis Collection explores the daily realities of multilingual education and the ways in which it can\
-    \ support inclusive, equitable and effective learning across all stages of education."
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Framing US interventionism: media, representation, and foreign policy'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/dafbffddbi
-  description: This Humanities and Social Sciences Communications Collection examines the communicative and symbolic aspects
-    of US interventionism, with a focus on how the media, both domestic and foreign, portray the US and the states it interacts
-    with.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Human judgment, governance, and well-being in digitally mediated service systems.
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/caaifgijch
-  description: This Collection aims to provide a globally relevant, human-centred understanding of responsible generative
-    AI and to connect research communities that often study human judgment, technology governance, service systems, and well-being.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Multimodal literacy and media literacy
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/dgeabeahab
-  description: This Collection welcomes research examining multimodal and media literacies as social, cultural, educational
-    and political practices.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Mapping propaganda: practices, media and power'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/gbddcjbdbi
-  description: This Collection welcomes research that maps propaganda practices across different historical periods, political
-    systems, cultural settings and forms of media.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Light and the built environment: infrastructure, perception, and the human impacts of illumination'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/gdecgbgeii
-  description: This Collection explores the cultural, spatial, human health policy, and general political dimensions of artificial
-    illumination. It considers how light functions as a marker of development, and a medium through which safety and visibility
-    are negotiated.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Food security: insights from land use transition, population aging, and agricultural product circulation'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/fbebiccjdh
-  description: This Humanities and Social Sciences Communications Collection welcomes research on the challenges, innovations,
-    and solutions related to food security.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Under the spell: the rise and impact of conspiracy theories and cults in modern society'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/fgadegjjbe
-  description: In today's hyper-connected world, cults and conspiracy theories have found fertile ground to flourish, often
-    preying on societal fears, uncertainties, and the human need for belonging. With the rapid spread of misinformation through
-    social media, modern cults and fringe beliefs are evolving beyond physical communities into digital echo chambers. These
-    movements can wield significant influence, from undermining trust in public institutions to shaping political and social
-    behaviour.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Euroscepticism in theory and practice
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/bhedgiidhc
-  description: The Collection invites theoretical, empirical, historical, and comparative research examining both established
-    and emerging forms of Euroscepticism.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Affordable housing: challenges, innovations, and solutions'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/bidghfhiga
-  description: "\uFEFFThis Collection welcomes research on the challenges, innovations, and solutions related to affordable\
-    \ housing."
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Emotional memory: construction, recall and meaning-making'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/gaidhdhbdh
-  description: Exploring the mechanisms, functions and consequences of emotionally charged memories, and the ways in which
-    they are shaped by factors such as personal meaning, social context and developmental stage
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Socio-economic inequalities in educational opportunities and outcomes
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/fejifdciii
-  description: This Humanities and Social Sciences Collection invites interdisciplinary scholarship that explores the relationship
-    between socio-economic inequalities and educational outcomes across diverse cultural, historical and institutional contexts.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'The new intelligence age: surveillance, espionage and power'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/hfiahhicfb
-  description: This Humanities and Social Sciences Communications Collection invites research exploring the transformation
-    of espionage, intelligence, and information-gathering in the contemporary world.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'When communication goes wrong: exploring the psychology and linguistics of miscommunication'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/baacgejaga
-  description: Through this call, we aim to bring together research that uncovers the psychological and linguistic processes
-    that underlie miscommunication and offer insights into strategies that can minimise them.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Awe and wonder – cultural, emotional and existential perspectives
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/bjbahbehih
-  description: This Collection explores how wonder and awe operate not only within individuals, but across cultures, histories,
-    social structures and belief systems and in contemporary life.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Censorship, power and the politics of expression
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/hbjbgffeab
-  description: This Collection welcomes research examining censorship as a historical, political, cultural and social phenomenon.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Political ‘extremists’ and ‘moderates’: psychological mechanisms and social perceptions'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/afhfachibe
-  description: This Collection explores the psychological and social underpinnings of political and ideological extremism
-    and perceptions of what constitutes being politically ‘moderate’.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Digitalisation and inequality in later-life work: risks, resilience, and inclusion'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/baafedhbdj
-  description: This Collection welcomes interdisciplinary research examining how digitalisation transforms opportunities,
-    risks and inequalities in later-life work.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Inclusive education
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/dcfjchacag
-  description: This Collection invites interdisciplinary contributions that critically examine the theories, practices, and
-    politics of inclusive education.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Taxes, tariffs and trade wars in the global economy
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/gcjdcjabgd
-  description: This Collection invites research that interrogates taxes, tariffs and trade wars primarily through the lens
-    of global economics and finance, and international business studies.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Translating food futures: multilingual communication, responsible innovation, and everyday sustainability'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/iiibiahjci
-  description: Food futures refer to emerging transformations in food production, distribution, regulation, and consumption
-    under conditions of climate pressure, technological change, and sustainability transition.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'The rise of informal digital learning: new paradigms for pedagogy, equity and educational futures'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/fiigeaggcf
-  description: Informal digital learning, spanning engagement with mobile devices, online platforms, and AI tools, is reshaping
-    how education is experienced and understood in the digital age. Submissions that integrate critical, theoretical, and
-    global perspectives are especially encouraged, as are studies that foreground issues of social justice, diversity, and
-    inclusion in digital learning.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Emotions in politics: democratic participation, belonging and division'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/gdfdffgfge
-  description: This Collection aims to advance interdisciplinary research on the role of emotions in political participation,
-    democratic life and collective political identities.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Far-right mobilisation and democratic transformation
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/fcbfiecieg
-  description: This Humanities and Social Sciences Communications Collection examines the contemporary dynamics of far-right
-    mobilisation and its implications for democracy. We invite interdisciplinary contributions from political science, sociology,
-    media studies, history, law, anthropology, and related fields that explore how far-right actors mobilise, gain legitimacy,
-    interact with institutions and opponents, and influence democratic life across different context
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Political trust: trends, crises, and measurement'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/ejjcigjgee
-  description: This Collection invites scholarship that examines political trust as a dynamic, multidimensional phenomenon.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Ageism
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/abccbiafgh
-  description: This Collection invites scholarship that explores ageism in all its forms.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Sacred substances, Social Worlds: Psychedelics Across Cultures'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/dhjcegfcfh
-  description: This cross-journal Collection collaboratively by Humanities & Social Sciences Communications and Scientific
-    Reports, brings together research from the humanities, social sciences, and natural sciences to examine how psychedelics
-    and entheogens shape human experience, social organisation, and biological systems.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Living with human enhancement – ethical, social, and psychological dimensions
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/biafefeaci
-  description: This Collection aims to explore and reframe the psychological, sociological, philosophical, ethical, cultural,
-    and political dimensions of human enhancement.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Pharmaceutical intellectual property
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/bffjbiagge
-  description: This Collection invites submissions addressing the multifaceted legal, economic, ethical, and policy dimensions
-    of pharmaceutical intellectual property from diverse disciplinary perspectives and geographical contexts.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Beyond the classroom: alternative education across contexts'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/jdiagcfbdi
-  description: This Collection examines alternative forms of education and their social, cultural, political, and psychological
-    implications. We invite research that explores alternative educational practices, including community-led learning, informal
-    and non-formal education, experimental pedagogies, digital learning spaces, and decolonial or indigenous knowledge systems.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Crisis and resilience in Latin American politics
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/dgaccbigjj
-  description: This Collection seeks to explore continuity and change in Latin American politics in both historical and contemporary
-    perspectives.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Museums and archives as educational institutions
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/ceadaajfhd
-  description: This Collection invites interdisciplinary scholarship that examines museums and archives as sites of formal
-    and informal education, exploring their pedagogical strategies, social responsibilities, and transformative potential.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Contemporary dialogues in global critical theory
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/ciiaeejbii
-  description: This Collection aims to explore social, political, and academic debates that have emerged specifically in the
-    21st Century and are crucial for the development of our global societies.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Grievances and victimhood in social and political engagement
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/cgebiajcie
-  description: This Collection explores how grievance and victimhood shape political and social engagement, particularly the
-    social and behavioural psychological dimensions of grievance formation, mobilisation, and political expression.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Food politics in the Global South
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/ighcaihiec
-  description: This Humanities and Social Sciences Communications Collection seeks critical, interdisciplinary reflections
-    on the politics of food in the Global South. We welcome empirical and theoretical contributions from political science,
-    sociology, anthropology, economics, history, development studies, environmental studies, and related fields.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Translating across cultures: literature, film and other media'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/gibifiddaj
-  description: This Collection invites interdisciplinary scholarship that explores translation as a cultural, aesthetic, and
-    political practice across literature, film, and other media.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Sign Languages: acquisition, application and transmission'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/aeiidcjiga
-  description: This Collection seeks to explore sign languages as linguistic, cultural, and social phenomena.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: The politics of museums and national monuments
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/bgfibcchjj
-  description: This Collection invites interdisciplinary scholarship that interrogates the politics of museums and national
-    monuments.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Zombies in culture, society, and thought
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/gjhijaeefg
-  description: This Collection invites interdisciplinary scholarship that engages with the zombie as a cultural, philosophical,
-    and social figure.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Burnout
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/ggjdhifbfe
-  description: This Collection invites scholarship that explores burnout from across the humanities and social sciences.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Fiscal policies and energy vulnerability: tackling fuel and energy poverty in a changing global landscape'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/bcedhjdffh
-  description: This Collection seeks to address the urgent and evolving intersection of fiscal policy and energy poverty,
-    a critical issue amid recent international crises, climate transition imperatives, and rising energy costs.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Research futures: opportunities, challenges, and competitiveness of doctoral and early-career researchers'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/jjbecghcag
-  description: This Collection aims to generate a comprehensive, interdisciplinary exploration of the evolving conditions
-    of doctoral and early-career research, including both challenges and opportunities.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Arctic exceptionalism amidst emerging global tensions
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/iafdhgdcad
-  description: This Collection explores the increasing pressure on the cooperative and peaceful shared governance of the Arctic,
-    due to rising global geopolitical tension.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Transdisciplinary research for transformative change: from conceptual insights to societal impact'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/dajgjhbcfg
-  description: This article Collection aims to advance transdisciplinary and transformative conceptual and methodological
-    approaches to societal and global challenges.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Political participation and mobilisation in Central and Eastern Europe
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/bfccjjdhbg
-  description: This Collection aims to facilitate interdisciplinary dialogue on political participation and mobilisation in
-    Central and Eastern Europe by examining historical trajectories, contemporary practices, and emerging trends.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Psychology of racism and prejudice
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/jghdcfgjii
-  description: This Collection investigates the psychology of racism and prejudice, bringing together insights from cognitive,
-    social, developmental, and cultural psychology, as well as sociology, history, and anthropology.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: The economics of social mobility
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/gcdcdcfbce
-  description: This Collection invites research that explores social mobility primarily from the perspective of economics,
-    including labour economics, public finance, development economics, and macroeconomics.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Contemporary Catholicism(s): global perspectives on belief, power and identity'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/ahacifjjig
-  description: This Collection seeks to critically examine the political, social and cultural dimensions of Catholicism today,
-    including interdisciplinary perspectives, that explore Catholicism.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Critical simulation studies
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/aabdfahjif
-  description: This Humanities and Social Sciences Communications Collection invites scholars to explore the empirical growth
-    of simulation across a wide range of domains. There will be a cross-cutting emphasis on the digital aspects of simulation,
-    including algorithms, large language models (GenAI), bots, and technology platforms.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Rethinking the blue economy: sustainability, equity and ocean futures'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/egahhhbifb
-  description: This Collection seeks contributions that critically engage with the blue economy as both a policy agenda and
-    a field of practice, exploring its implications across political, ecological and economic domains.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Terrorism, radicalisation and social order: perspectives on emerging threats and responses'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/ejdcaehbha
-  description: This Humanities and Social Sciences Communications Collection invites research papers examining terrorism and
-    terrorist threats through the lenses of political science, sociology and related disciplines. We welcome original research
-    that explores the causes, dynamics and consequences of terrorism, as well as responses to it, in both contemporary and
-    historical contexts.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Loneliness and social isolation
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/djjhacjggg
-  description: This Collection invites research that sheds light on loneliness, social isolation and related themes, such
-    as what makes people lonely or socially isolated, and what can be done to alleviate negative effects
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Education in the Anthropocene
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/ebiaebbaaj
-  description: This Collection explores learning and pedagogy as a backdrop to navigate the barriers of the renewed aspiration
-    of a transition economy.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'From bits of history to bytes of data: AI and the study of the ancient Near East'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/ibaaacccci
-  description: This Collection aims at examining the computational and digital study of “greater Western Asia” and its epistemological
-    implications.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Culture in code: intercultural competence in the age of AI and globalisation'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/jfijibbbah
-  description: This Collection explores complex interactions between cutting-edge technological advancements and the intricate
-    tapestry of cultural interactions.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Divisive politics, polarisation and democratic decline
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/jfbdfbhaja
-  description: This collection sets out to take a holistic view of what has been termed ‘nasty politics’ and its implications
-    for society and democracy.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Philosophy [in:of:for:and] digital knowledge infrastructures
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/iiafadfeaf
-  description: This Collection will bring together philosophical contributions concerning digital knowledge infrastructure,
-    broadly construed.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: STEM education
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/gabichegcb
-  description: This Guest Edited Collection invites research and review articles on all aspects of STEM teaching, learning,
-    and assessment.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Expertise in integration and implementation for transformative research
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/ahbhdghcda
-  description: Collection examining the specialised knowledge, skills, competencies and dispositional attributes required
-    to identify which disciplinary and stakeholder knowledges are relevant, synthesise different perspectives, manage power
-    imbalances and legacies of colonisation in researching problems, and accommodate conflicting values and world views, including
-    across different cultures.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Continuity and change in Russian politics
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/zsjgyfyvfr
-  description: Explorations of how continuity and change have shaped Russian politics over the last century and what their
-    legacies are today.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Discourse studies: theories and methodologies at the crossroads of language and society'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/gxplbgvcbv
-  description: Contemporary challenges in the broader context of discourse studies from a range of theoretical and methodological
-    vantage points.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Interdisciplinarity in theory and practice
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/qtqsgncqqp
-  description: This collection is concerned primarily with the theory and practice of interdisciplinarity.
