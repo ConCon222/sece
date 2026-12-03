@@ -1472,6 +1472,17 @@
   link: https://link.springer.com/collections/jcgbccagdb
   description: 'Guest Editors: Juldyz Smagulova and Artem Zadorozhnyy This topical collection approaches Central Asia, comprising
     Kazakhstan, Kyrgyzstan, Uzbekistan, Turkmenistan, and Tajikistan, as a theoretically generati...'
+- journal: BMC Medical Education
+  publisher: Springer
+  tag: *id006
+  title: Professionalism training in healthcare
+  abstract_deadline: ''
+  fullpaper_deadline: 03 September 2027
+  fullpaper_deadline_sort: '2027-09-03'
+  editors: ''
+  link: https://link.springer.com/collections/haahcicghi
+  description: Professionalism training in healthcare is foundational to the development of competent, compassionate, and
+    ethical practitioners. As the healthcare landscape evolves, driven by technological advances, shifti...
 - journal: System
   publisher: Elsevier
   tag:
@@ -1988,6 +1999,17 @@
 - journal: Nature Communications
   publisher: Nature Portfolio
   tag: *id007
+  title: Peptide drug design
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/iaafbfhcch
+  description: We are interested in methodological studies, including both computational and experimental approaches for designing
+    new peptide therapeutics. We also welcome research presenting experimentally validated design of novel peptides.
+- journal: Nature Communications
+  publisher: Nature Portfolio
+  tag: *id007
   title: Carbon dioxide conversion using homogeneous catalysis
   abstract_deadline: ''
   fullpaper_deadline: ''
@@ -2165,6 +2187,18 @@
   link: https://www.nature.com/collections/gfciebghci
   description: With this cross-journal Collection, the editors bring together studies that advance understanding of how fire
     influences environmental and societal sustainability and explore pathways to reduce fire risk and enhance resilience.
+- journal: Nature Communications
+  publisher: Nature Portfolio
+  tag: *id007
+  title: Total Synthesis and Chemistry of Natural Products
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/dghibdhfeg
+  description: This cross-journal Collection highlights manuscripts on total synthesis, including innovative methodology,
+    retrosynthetic design, bioinspired strategies, AI-assisted retrosynthesis, and emerging technologies such as automation
+    and high-throughput experimentation; as well as natural product discovery and diversification.
 - journal: Nature Communications
   publisher: Nature Portfolio
   tag: *id007
@@ -2879,17 +2913,6 @@
 - journal: Nature Communications
   publisher: Nature Portfolio
   tag: *id007
-  title: Peptide drug design
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/iaafbfhcch
-  description: We are interested in methodological studies, including both computational and experimental approaches for designing
-    new peptide therapeutics. We also welcome research presenting experimentally validated design of novel peptides.
-- journal: Nature Communications
-  publisher: Nature Portfolio
-  tag: *id007
   title: Coral Biology Under Climate Stress
   abstract_deadline: ''
   fullpaper_deadline: ''
@@ -3511,18 +3534,6 @@
     Reports invite manuscripts that highlight how epigenetics shapes plant development, stress responses and adaptation. We
     also welcome studies developing and utilizing advanced technologies such as epigenomic mapping, single cell epigenomics,
     and multi-omics approaches to provide insights into plant epigenetic mechanisms.
-- journal: Nature Communications
-  publisher: Nature Portfolio
-  tag: *id007
-  title: Total Synthesis and Chemistry of Natural Products
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/dghibdhfeg
-  description: This cross-journal Collection highlights manuscripts on total synthesis, including innovative methodology,
-    retrosynthetic design, bioinspired strategies, AI-assisted retrosynthesis, and emerging technologies such as automation
-    and high-throughput experimentation; as well as natural product discovery and diversification.
 - journal: Nature Communications
   publisher: Nature Portfolio
   tag: *id007
