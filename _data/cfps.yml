@@ -97,18 +97,6 @@
   link: https://www.nature.com/collections/igajhfddcg
   description: This Collection invites interdisciplinary scholarship that situates the Nobel Prize within broader historical
     and cultural frameworks.
-- journal: Nature Aging
-  publisher: Nature Portfolio
-  tag: &id027
-  - Life Sciences
-  title: Cellular Senescence 2025
-  abstract_deadline: ''
-  fullpaper_deadline: 03 December 2026
-  fullpaper_deadline_sort: '2026-12-03'
-  editors: ''
-  link: https://www.nature.com/collections/ahgacgcgeh
-  description: This Collection invites research on cellular senescence, its mechanisms in aging and age-related diseases,
-    interactions with inflammation and immunity, and interventions targeting senescent cells to promote healthy longevity.
 - journal: Physical Education and Sport Pedagogy
   publisher: Taylor & Francis
   tag:
@@ -742,6 +730,16 @@
   editors: Kevin Wai Ho Yung (The Education University of Hong Kong); Anas Hajar (Nazarbayev University); M. Obaidul Hamid
     (The University of Queensland)
   link: https://think.taylorandfrancis.com/special_issues/language-policy-shadows-dynamics-class-agency-mobility-private-supplementary-tutoring/
+  description: ''
+- journal: TESOL Quarterly
+  publisher: Wiley
+  tag: *id011
+  title: 'Research–Practice Partnerships in English Language Education: Co-Constructing Practitioner-Responsive ISLA Evidence'
+  abstract_deadline: ''
+  fullpaper_deadline: 31 January 2027
+  fullpaper_deadline_sort: '2027-01-31'
+  editors: ''
+  link: https://onlinelibrary.wiley.com/page/journal/15457249/homepage/call-for-papers/si-2026-001404
   description: ''
 - journal: Sex Education
   publisher: Taylor & Francis
@@ -3687,31 +3685,6 @@
 - journal: Nature Communications
   publisher: Nature Portfolio
   tag: *id007
-  title: Exercise and Physical Activity in Health and Disease
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/ggcficdbdg
-  description: With this cross-journal Collection, the editors at Nature Communications, Communications Medicine, npj Exercise
-    Medicine and Health, and Scientific Reports invite manuscripts that highlight work exploring the mechanisms through which
-    exercise modulates health, preclinical and clinical interventional studies as well as epidemiological and public health
-    research.
-- journal: Nature Communications
-  publisher: Nature Portfolio
-  tag: *id007
-  title: Nanomedicine Applied in Cancer Treatment Failure
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/ihiiecbhji
-  description: This cross-journal collection will consider submissions of research articles that highlight advances in nanomedicine
-    aimed at overcoming cancer treatment failure, as well as nanotechnology used to uncover the underlying biological mechanisms
-    of such failure.
-- journal: Nature Communications
-  publisher: Nature Portfolio
-  tag: *id007
   title: Cost-Effective Instrumentation and Simplified Design for Optical Imaging
   abstract_deadline: ''
   fullpaper_deadline: ''
@@ -4045,7 +4018,8 @@
     aims to promote inclusive strategies and foster a deeper understanding of learning in all its forms.
 - journal: Nature Aging
   publisher: Nature Portfolio
-  tag: *id027
+  tag:
+  - Life Sciences
   title: Cognitive Resilience in Aging
   abstract_deadline: ''
   fullpaper_deadline: ''
