@@ -1481,6 +1481,17 @@
   link: https://link.springer.com/collections/haahcicghi
   description: Professionalism training in healthcare is foundational to the development of competent, compassionate, and
     ethical practitioners. As the healthcare landscape evolves, driven by technological advances, shifti...
+- journal: BMC Medical Education
+  publisher: Springer
+  tag: *id006
+  title: Pediatric healthcare
+  abstract_deadline: ''
+  fullpaper_deadline: 07 September 2027
+  fullpaper_deadline_sort: '2027-09-07'
+  editors: ''
+  link: https://link.springer.com/collections/cjfehdhfdf
+  description: The field of pediatrics requires not only clinical advancements but also an in-depth understanding of educational
+    methodologies that effectively equip future healthcare professionals. As we strive to improve...
 - journal: System
   publisher: Elsevier
   tag:
