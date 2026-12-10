@@ -143,6 +143,17 @@
   link: https://www.nature.com/collections/feeghfcbgc
   description: This Collection aims to explore the conditions of possibility for a translational humanities. It asks how humanities-based
     knowledge can be made applicable, actionable, and socially engaged.
+- journal: TESOL Quarterly
+  publisher: Wiley
+  tag: &id009
+  - Language Education & Acquisition
+  title: 'Translanguaging in TESOL: Psychological Dynamics and L2 Oral Performance in Multilingual Classrooms'
+  abstract_deadline: ''
+  fullpaper_deadline: 30 December 2026
+  fullpaper_deadline_sort: '2026-12-30'
+  editors: ''
+  link: https://onlinelibrary.wiley.com/page/journal/15457249/homepage/call-for-papers/si-2026-001253
+  description: ''
 - journal: Information Processing & Management
   publisher: Elsevier
   tag: &id003
@@ -583,8 +594,7 @@
     as pre-clinical and clinical studies exploring potential therapeutic strategies to target neural–cancer interactions.
 - journal: TESOL Quarterly
   publisher: Wiley
-  tag: &id010
-  - Language Education & Acquisition
+  tag: *id009
   title: 'Negotiating Multilingual Education in an EMI World: Institutions, Ideologies, and Transformation'
   abstract_deadline: ''
   fullpaper_deadline: 31 January 2027
@@ -607,7 +617,7 @@
     to sustainability practices, seen as place-based, culture-based and community-based. We invit...
 - journal: International Journal of STEM Education
   publisher: Springer
-  tag: &id009
+  tag: &id010
   - Educational Technology
   - STEM Education
   title: AI Literacy and STEM Education
@@ -620,7 +630,7 @@
     to the 20th century. Early AI systems were typically standalone computer-based environments, often i...
 - journal: International Journal of STEM Education
   publisher: Springer
-  tag: *id009
+  tag: *id010
   title: Assessment for STEM Education in the AI Era
   abstract_deadline: ''
   fullpaper_deadline: 31 January 2027
@@ -655,7 +665,7 @@
   description: ''
 - journal: TESOL Quarterly
   publisher: Wiley
-  tag: *id010
+  tag: *id009
   title: Generative AI in TESOL Teacher Education and Professional Development
   abstract_deadline: ''
   fullpaper_deadline: 31 January 2027
@@ -665,7 +675,7 @@
   description: ''
 - journal: TESOL Quarterly
   publisher: Wiley
-  tag: *id010
+  tag: *id009
   title: 'Ecological Approaches to Language Learning and Teaching: Relationality, Languaging, and Participation'
   abstract_deadline: ''
   fullpaper_deadline: 31 January 2027
@@ -675,7 +685,7 @@
   description: ''
 - journal: TESOL Quarterly
   publisher: Wiley
-  tag: *id010
+  tag: *id009
   title: 'Advancing Positive Institutions in TESOL Teacher Education: A Dialogue between Positive Psychology and Critical
     Perspectives'
   abstract_deadline: ''
@@ -699,7 +709,7 @@
   description: ''
 - journal: TESOL Quarterly
   publisher: Wiley
-  tag: *id010
+  tag: *id009
   title: 'Research–Practice Partnerships in English Language Education: Co-Constructing Practitioner-Responsive ISLA Evidence'
   abstract_deadline: ''
   fullpaper_deadline: 31 January 2027
@@ -1396,7 +1406,7 @@
     increasingly multilingual, multicultural, and mobile societies. Across diverse contexts, children n...'
 - journal: International Journal of STEM Education
   publisher: Springer
-  tag: *id009
+  tag: *id010
   title: Mathematics and Effective STEM Learning
   abstract_deadline: ''
   fullpaper_deadline: 31 August 2027
@@ -1414,16 +1424,6 @@
   fullpaper_deadline_sort: '2027-08-31'
   editors: 'Guest editors: Karol Nowakowski, So Miyagawa, Michal Ptaszynski'
   link: https://www.sciencedirect.com/special-issue/333393/multilingual-and-multimodal-solutions-for-low-resource-indigenous-endangered-languages-and-dialects
-  description: ''
-- journal: TESOL Quarterly
-  publisher: Wiley
-  tag: *id010
-  title: 'Translanguaging in TESOL: Psychological Dynamics and L2 Oral Performance in Multilingual Classrooms'
-  abstract_deadline: ''
-  fullpaper_deadline: 31 August 2027
-  fullpaper_deadline_sort: '2027-08-31'
-  editors: ''
-  link: https://onlinelibrary.wiley.com/page/journal/15457249/homepage/call-for-papers/si-2026-001253
   description: ''
 - journal: Language Policy
   publisher: Springer
@@ -4501,17 +4501,6 @@
   link: https://www.nature.com/collections/bgfibcchjj
   description: This Collection invites interdisciplinary scholarship that interrogates the politics of museums and national
     monuments.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Zombies in culture, society, and thought
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/gjhijaeefg
-  description: This Collection invites interdisciplinary scholarship that engages with the zombie as a cultural, philosophical,
-    and social figure.
 - journal: Humanities and Social Sciences Communications
   publisher: Nature Portfolio
   tag: *id001
