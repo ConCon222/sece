@@ -1,27 +1,3 @@
-- journal: Studies in Educational Evaluation
-  publisher: Elsevier
-  tag:
-  - General Education
-  - Educational Assessment
-  title: Long-term change in school and teaching culture
-  abstract_deadline: ''
-  fullpaper_deadline: 01 December 2026
-  fullpaper_deadline_sort: '2026-12-01'
-  editors: 'Guest editors: Prof. Dr. Eckhard Klieme, Prof. Dr. Falk Radisch, Prof. Dr. Katharina Maag Merki'
-  link: https://www.sciencedirect.com/special-issue/334556/long-term-change-in-school-and-teaching-culture
-  description: ''
-- journal: Early Education and Development
-  publisher: Taylor & Francis
-  tag:
-  - Early Childhood Education
-  title: 'Reimagining STEM Learning Through Family, Culture, and Community Partnerships: Perspectives Across Home, School,
-    and Informal Learning Contexts'
-  abstract_deadline: 01 December 2026
-  fullpaper_deadline: 01 March 2027
-  fullpaper_deadline_sort: '2026-12-01'
-  editors: Jessica Rush Leeker (Cornell University); Andres Sebastian Bustamante (University of California, Irvine)
-  link: https://think.taylorandfrancis.com/special_issues/reimagining-stem-learning-through-family-culture-and-community-partnerships-perspectives-across-home-school-and-informal-learning-contexts/
-  description: ''
 - journal: Humanities and Social Sciences Communications
   publisher: Nature Portfolio
   tag: &id001
@@ -1174,6 +1150,17 @@
   link: https://link.springer.com/collections/gbjfaejjdg
   description: 'Guest Editors: Steve Graham, Arizona State University, USA and Albert W. Li, University of Houston, USA Writing
     is an essential skill for success in the world today. Students who do not develop strong writin...'
+- journal: Sociology of Education
+  publisher: SAGE
+  tag:
+  - Education Policy & Social Issues
+  title: Call for papers
+  abstract_deadline: ''
+  fullpaper_deadline: April 1, 2027
+  fullpaper_deadline_sort: '2027-04-01'
+  editors: ''
+  link: https://journals.sagepub.com/pb-assets/cmscontent/SOE/Sociology%20of%20Education%202028%20Call%20for%20Editor%20Applications%20EXTENDED-1796753747227.pdf
+  description: Applications are open for the next editor(s) of Sociology of Education . Apply by April 1, 2027, at publications@asanet.org.
 - journal: Humanities and Social Sciences Communications
   publisher: Nature Portfolio
   tag: *id001
@@ -4626,28 +4613,6 @@
 - journal: Humanities and Social Sciences Communications
   publisher: Nature Portfolio
   tag: *id001
-  title: 'Culture in code: intercultural competence in the age of AI and globalisation'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/jfijibbbah
-  description: This Collection explores complex interactions between cutting-edge technological advancements and the intricate
-    tapestry of cultural interactions.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Divisive politics, polarisation and democratic decline
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/jfbdfbhaja
-  description: This collection sets out to take a holistic view of what has been termed ‘nasty politics’ and its implications
-    for society and democracy.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
   title: STEM education
   abstract_deadline: ''
   fullpaper_deadline: ''
@@ -4669,28 +4634,6 @@
     to identify which disciplinary and stakeholder knowledges are relevant, synthesise different perspectives, manage power
     imbalances and legacies of colonisation in researching problems, and accommodate conflicting values and world views, including
     across different cultures.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: Continuity and change in Russian politics
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/zsjgyfyvfr
-  description: Explorations of how continuity and change have shaped Russian politics over the last century and what their
-    legacies are today.
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: *id001
-  title: 'Discourse studies: theories and methodologies at the crossroads of language and society'
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/gxplbgvcbv
-  description: Contemporary challenges in the broader context of discourse studies from a range of theoretical and methodological
-    vantage points.
 - journal: Humanities and Social Sciences Communications
   publisher: Nature Portfolio
   tag: *id001
