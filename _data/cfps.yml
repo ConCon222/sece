@@ -1,16 +1,3 @@
-- journal: Humanities and Social Sciences Communications
-  publisher: Nature Portfolio
-  tag: &id001
-  - Interdisciplinary Science
-  - General Education
-  title: 'The Nobel Prize: historical and sociocultural perspectives'
-  abstract_deadline: ''
-  fullpaper_deadline: 02 December 2026
-  fullpaper_deadline_sort: '2026-12-02'
-  editors: ''
-  link: https://www.nature.com/collections/igajhfddcg
-  description: This Collection invites interdisciplinary scholarship that situates the Nobel Prize within broader historical
-    and cultural frameworks.
 - journal: Physical Education and Sport Pedagogy
   publisher: Taylor & Francis
   tag:
@@ -63,7 +50,9 @@
   description: ''
 - journal: Humanities and Social Sciences Communications
   publisher: Nature Portfolio
-  tag: *id001
+  tag: &id001
+  - Interdisciplinary Science
+  - General Education
   title: Education for marginalised or displaced populations
   abstract_deadline: ''
   fullpaper_deadline: 20 December 2026
@@ -4344,6 +4333,17 @@
   description: This cross-journal Collection collaboratively by Humanities & Social Sciences Communications and Scientific
     Reports, brings together research from the humanities, social sciences, and natural sciences to examine how psychedelics
     and entheogens shape human experience, social organisation, and biological systems.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'The Nobel Prize: historical and sociocultural perspectives'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/igajhfddcg
+  description: This Collection invites interdisciplinary scholarship that situates the Nobel Prize within broader historical
+    and cultural frameworks.
 - journal: Humanities and Social Sciences Communications
   publisher: Nature Portfolio
   tag: *id001
