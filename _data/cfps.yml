@@ -1,18 +1,3 @@
-- journal: Physical Education and Sport Pedagogy
-  publisher: Taylor & Francis
-  tag:
-  - Subject Education
-  - Physical Education
-  title: '(Re)connecting Physical Education to the living world: ecocentric, embodied and indigenous pedagogies for sustainability
-    education'
-  abstract_deadline: 04 December 2026
-  fullpaper_deadline: 30 April 2027
-  fullpaper_deadline_sort: '2026-12-04'
-  editors: Mary Schirrer (Université de Lorraine (France), LISEC UR 2310); Léa Gottsmann (Université de Rennes (France), VIPS
-    UR 3646); Lisa Lefèvre (HEP Vaud (Switzerland), E3S UR1342); Aline Paintendre (University de Reims Champagne Ardenne (France),
-    PSMS EA7507); Christophe Schnitzler (HEP Vaud (Switzerland), E3S UR1342)
-  link: https://think.taylorandfrancis.com/special_issues/reconnecting-physical-education-to-the-living-world/
-  description: Aline Paintendre , University de Reims Champagne Ardenne (France), PSMS EA7507 aline.paintendre@univ-reims.fr
 - journal: BMC Medical Education
   publisher: Springer
   tag:
@@ -4564,6 +4549,18 @@
   link: https://www.nature.com/collections/ahacifjjig
   description: This Collection seeks to critically examine the political, social and cultural dimensions of Catholicism today,
     including interdisciplinary perspectives, that explore Catholicism.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: Critical simulation studies
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/aabdfahjif
+  description: This Humanities and Social Sciences Communications Collection invites scholars to explore the empirical growth
+    of simulation across a wide range of domains. There will be a cross-cutting emphasis on the digital aspects of simulation,
+    including algorithms, large language models (GenAI), bots, and technology platforms.
 - journal: Humanities and Social Sciences Communications
   publisher: Nature Portfolio
   tag: *id001
