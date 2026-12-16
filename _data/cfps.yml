@@ -3629,17 +3629,6 @@
 - journal: Nature Communications
   publisher: Nature Portfolio
   tag: *id007
-  title: Large language models in psychology
-  abstract_deadline: ''
-  fullpaper_deadline: ''
-  fullpaper_deadline_sort: '9999-99-99'
-  editors: ''
-  link: https://www.nature.com/collections/badbafeeca
-  description: With this cross-journal Collection, the editors at Nature Communications, Communications Psychology and Communications
-    AI and Computing invite work on the intersection of psychology and LLMs.
-- journal: Nature Communications
-  publisher: Nature Portfolio
-  tag: *id007
   title: 'Data for AI, AI for Data: cross-disciplinary cleaning, processing and analysis approaches'
   abstract_deadline: ''
   fullpaper_deadline: ''
