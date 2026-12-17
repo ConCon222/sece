@@ -1124,17 +1124,6 @@
   link: https://link.springer.com/collections/gbjfaejjdg
   description: 'Guest Editors: Steve Graham, Arizona State University, USA and Albert W. Li, University of Houston, USA Writing
     is an essential skill for success in the world today. Students who do not develop strong writin...'
-- journal: Sociology of Education
-  publisher: SAGE
-  tag:
-  - Education Policy & Social Issues
-  title: Call for papers
-  abstract_deadline: ''
-  fullpaper_deadline: April 1, 2027
-  fullpaper_deadline_sort: '2027-04-01'
-  editors: ''
-  link: https://journals.sagepub.com/pb-assets/cmscontent/SOE/Sociology%20of%20Education%202028%20Call%20for%20Editor%20Applications%20EXTENDED-1796753747227.pdf
-  description: Applications are open for the next editor(s) of Sociology of Education . Apply by April 1, 2027, at publications@asanet.org.
 - journal: Humanities and Social Sciences Communications
   publisher: Nature Portfolio
   tag: *id001
@@ -3992,6 +3981,17 @@
   link: https://www.nature.com/collections/aabfdcdgce
   description: In this collection we invite original research, reviews and perspectives that advance our understanding of
     the mechanisms and determinants of cognitive resilience in the aging brain.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'Behavioural science for sustainability: from evidence to policy and practice'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/igdagiihcg
+  description: This Collection will examine when, why and for whom behavioural approaches can help address environmental and
+    sustainability challenges.
 - journal: Humanities and Social Sciences Communications
   publisher: Nature Portfolio
   tag: *id001
