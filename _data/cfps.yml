@@ -34,18 +34,6 @@
   link: https://www.nature.com/collections/eeffgbfaah
   description: This Collection invites critical, interdisciplinary contributions that examine the politics, practices, and
     possibilities of education for marginalised or displaced populations.
-- journal: Advances in Health Sciences Education
-  publisher: Springer
-  tag: &id011
-  - Medical Education
-  title: 'Special Issue: Program Evaluation Scholarship in Health Professions Education'
-  abstract_deadline: ''
-  fullpaper_deadline: 21 December 2026
-  fullpaper_deadline_sort: '2026-12-21'
-  editors: ''
-  link: https://link.springer.com/collections/ijhbajfjcb
-  description: Although outcome-based models (such as Kirkpatrick’s hierarchy) have dominated program evaluation in health
-    professions education for decades, it is particularly concerning that many educational evaluations ...
 - journal: Humanities and Social Sciences Communications
   publisher: Nature Portfolio
   tag: *id001
@@ -631,6 +619,18 @@
   editors: ''
   link: https://onlinelibrary.wiley.com/page/journal/15457249/homepage/call-for-papers/si-2026-001404
   description: ''
+- journal: Advances in Health Sciences Education
+  publisher: Springer
+  tag: &id011
+  - Medical Education
+  title: 'Special Issue: Program Evaluation Scholarship in Health Professions Education'
+  abstract_deadline: ''
+  fullpaper_deadline: 01 February 2027
+  fullpaper_deadline_sort: '2027-02-01'
+  editors: ''
+  link: https://link.springer.com/collections/ijhbajfjcb
+  description: Although outcome-based models (such as Kirkpatrick’s hierarchy) have dominated program evaluation in health
+    professions education for decades, it is particularly concerning that many educational evaluations ...
 - journal: Sex Education
   publisher: Taylor & Francis
   tag:
@@ -3969,6 +3969,17 @@
   link: https://www.nature.com/collections/aabfdcdgce
   description: In this collection we invite original research, reviews and perspectives that advance our understanding of
     the mechanisms and determinants of cognitive resilience in the aging brain.
+- journal: Humanities and Social Sciences Communications
+  publisher: Nature Portfolio
+  tag: *id001
+  title: 'From memory to metadata: digital archives, heritage, and the making of historical knowledge'
+  abstract_deadline: ''
+  fullpaper_deadline: ''
+  fullpaper_deadline_sort: '9999-99-99'
+  editors: ''
+  link: https://www.nature.com/collections/ebjbdbjdgi
+  description: This Collection explores digital archives as sites of memory-making, heritage preservation, representation,
+    and social justice.
 - journal: Humanities and Social Sciences Communications
   publisher: Nature Portfolio
   tag: *id001
